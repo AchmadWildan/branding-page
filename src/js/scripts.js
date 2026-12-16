@@ -1,6 +1,7 @@
 import dashboardQc from '../assets/video/dashboard-qc.mp4';
 import timbanganMp4 from '../assets/video/timbangan.mp4';
 import ControlHormann from '../assets/video/ControlHormann.mp4';
+import chatbotMp4 from '../assets/video/chatbot.mp4';
 
 $(document).ready(function () {
 
@@ -11,6 +12,7 @@ $(document).ready(function () {
     'dashboard-qc': dashboardQc,
     'timbangan': timbanganMp4,
     'ControlHormann': ControlHormann,
+    'chatbot': chatbotMp4,
   };
 
   $("#videoModal").on("show.bs.modal", function (event) {

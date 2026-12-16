@@ -28,7 +28,7 @@
         rel="stylesheet" />
     <!-- Bootstrap icons-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-  <script type="module" crossorigin src="./assets/index-4cdE9hAP.js"></script>
+  <script type="module" crossorigin src="./assets/index-Crd0PEkI.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-V993HDgX.css">
 </head>
 
@@ -81,18 +81,19 @@
                             <h1 class="hero-name mb-3">Achmad Wildan</h1>
 
                             <p class="hero-role mb-3">Full-Stack Developer di bidang <span
-                                    class="text-accent">Industrial
-                                    IT</span></p>
-                            <p class="hero-lead text-muted mb-4">Saya membangun aplikasi yang dipakai langsung di lantai
-                                produksi, mulai dari dashboard QC, aplikasi penimbangan, sampai kontrol pintu RFID.</p>
+                                    class="text-accent">Industrial IT &amp; ERP</span></p>
+                            <p class="hero-lead text-muted mb-4">Saya membangun sistem yang dipakai langsung di
+                                lantai produksi maupun kantor — dari dashboard QC, aplikasi penimbangan, kontrol pintu
+                                RFID, sampai ERP yang menyatukan pembelian, persediaan, dan distribusi.</p>
 
                             <!-- Tech Stack Icons -->
                             <div class="hero-stack-row mb-4 justify-content-center justify-content-lg-start">
-                                <span class="stack-chip"><i class="bi bi-filetype-ai"></i> AI</span>
-                                <span class="stack-chip"><i class="bi bi-filetype-js"></i> Node.js</span>
+                                <span class="stack-chip"><i class="bi bi-boxes"></i> ERPNext</span>
                                 <span class="stack-chip"><i class="bi bi-filetype-py"></i> Python</span>
                                 <span class="stack-chip"><i class="bi bi-filetype-php"></i> Laravel</span>
-                                <span class="stack-chip"><i class="bi bi-server"></i> SQL</span>
+                                <span class="stack-chip"><i class="bi bi-filetype-js"></i> JavaScript</span>
+                                <span class="stack-chip"><i class="bi bi-server"></i> MySQL</span>
+                                <span class="stack-chip"><i class="bi bi-filetype-ai"></i> Chatbot AI</span>
                             </div>
 
                             <!-- CTA Buttons -->
@@ -162,19 +163,18 @@
                             <div class="about-points text-start mx-auto mb-4">
                                 <div class="about-point">
                                     <i class="bi bi-check-circle-fill about-check"></i>
-                                    <p class="mb-0">Berpengalaman membangun sistem IT untuk produksi & gudang, termasuk
-                                        dashboard OEE, downtime monitoring, dan aplikasi checkweigher.</p>
+                                    <p class="mb-0">Membangun ERP terpusat untuk pembelian, persediaan, penjualan, dan
+                                        distribusi, lengkap dengan persetujuan digital dan jejak audit.</p>
                                 </div>
                                 <div class="about-point">
                                     <i class="bi bi-check-circle-fill about-check"></i>
-                                    <p class="mb-0">Mengembangkan sistem penimbangan material dan aplikasi kontrol pintu
-                                        berbasis RFID untuk lingkungan industri.</p>
+                                    <p class="mb-0">Berpengalaman mengembangkan sistem IT produksi dan gudang: dashboard
+                                        OEE, downtime monitoring, penimbangan material, hingga kontrol pintu RFID.</p>
                                 </div>
                                 <div class="about-point">
                                     <i class="bi bi-check-circle-fill about-check"></i>
-                                    <p class="mb-0">Mengembangkan sistem IT terintegrasi berbasis AI untuk membantu
-                                        analisa produksi
-                                        dan mendukung pengambilan keputusan yang lebih cepat dan akurat.</p>
+                                    <p class="mb-0">Menghubungkan ERP dengan aplikasi internal dan analisa produksi
+                                        berbasis AI agar keputusan manajemen lebih cepat dan akurat.</p>
                                 </div>
                             </div>
 
@@ -409,16 +409,31 @@
                                     </div>
                                     <div class="card-body p-4 d-flex flex-column">
                                         <h2 class="fw-bolder mb-2 project-title">Dashboard Production AI</h2>
-                                        <p class="mb-3 limit-text flex-grow-1">Dashboard Production AI merupakan
-                                            aplikasi berbasis web yang terintegrasi dengan chatbot AI untuk membantu
-                                            user dalam mendapatkan informasi mengenai produksi. Dashboard ini memiliki
-                                            fitur report dan visualisasi data yang mencakup rekap harian produksi,
-                                            live status mesin dan kontrol pintu, serta OEE pada setiap Plant.</p>
+                                        <dl class="project-points flex-grow-1 mb-3">
+                                            <div>
+                                                <dt>Masalah</dt>
+                                                <dd>Rekap produksi harian, status mesin, dan OEE tersebar di beberapa
+                                                    aplikasi, sehingga informasi harus dicari satu per satu.</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Solusi</dt>
+                                                <dd>Dashboard web terintegrasi chatbot AI yang menampilkan rekap
+                                                    produksi harian, live status mesin dan kontrol pintu, serta OEE per
+                                                    plant.</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Hasil</dt>
+                                                <dd>Informasi produksi tersedia dalam satu layar dan bisa ditanyakan
+                                                    lewat chat, tanpa rekap manual.</dd>
+                                            </div>
+                                        </dl>
                                         <div class="d-flex flex-wrap gap-2 mb-3">
                                             <span class="tag-chip">AI</span>
                                             <span class="tag-chip">Python</span>
                                             <span class="tag-chip">Laravel</span>
                                         </div>
+                                        <p class="project-note mb-2"><i class="bi bi-lock me-1"></i>Proyek internal
+                                            perusahaan, kode bersifat rahasia</p>
                                         <button type="button" class="btn btn-primary w-100 mt-auto" data-video="chatbot"
                                             data-bs-toggle="modal" data-bs-target="#videoModal" data-bs-keyboard="true">
                                             <i class="bi bi-play-circle me-2"></i>Video Demo Project
@@ -437,14 +452,23 @@
                                     </div>
                                     <div class="card-body p-4 d-flex flex-column">
                                         <h2 class="fw-bolder mb-2 project-title">AI Text-to-Speech</h2>
-                                        <p class="mb-3 limit-text flex-grow-1">AI Text-to-Speech merupakan API yang
-                                            berfungsi untuk mengubah hasil pengecekan produk yang diinputkan oleh tim
-                                            Quality Control (QC) ke dalam sistem menjadi suara secara otomatis. API ini
-                                            terintegrasi dengan sistem operasional produksi, sehingga setiap hasil
-                                            pengecekan yang telah diinputkan oleh tim QC dapat diproses dan dikonversi
-                                            menjadi output suara untuk membantu proses operasional dan pengecekan
-                                            produk.
-                                        </p>
+                                        <dl class="project-points flex-grow-1 mb-3">
+                                            <div>
+                                                <dt>Masalah</dt>
+                                                <dd>Hasil pengecekan QC hanya tersimpan di sistem, sehingga tim di area
+                                                    produksi masih bergantung pada layar dan laporan manual.</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Solusi</dt>
+                                                <dd>API text-to-speech yang mengubah hasil input QC menjadi suara
+                                                    otomatis, terhubung langsung ke sistem operasional produksi.</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Hasil</dt>
+                                                <dd>Hasil inspeksi terdengar langsung di area kerja, sehingga proses
+                                                    pengecekan berjalan tanpa membaca layar.</dd>
+                                            </div>
+                                        </dl>
                                         <div class="d-flex flex-wrap gap-2 mb-3">
                                             <span class="tag-chip">PyTorch</span>
                                             <span class="tag-chip">Python</span>
@@ -784,16 +808,12 @@
                                     </h5> -->
                                     <div class="skill-chips-grid">
                                         <div class="skill-chip-item">
-                                            <i class="bi bi-filetype-ai"></i>
-                                            <span>Chatbot AI</span>
+                                            <i class="bi bi-boxes"></i>
+                                            <span>ERPNext</span>
                                         </div>
                                         <div class="skill-chip-item">
-                                            <i class="bi bi-diagram-3"></i>
-                                            <span>RestAPI</span>
-                                        </div>
-                                        <div class="skill-chip-item">
-                                            <i class="bi bi-filetype-js"></i>
-                                            <span>JavaScript</span>
+                                            <i class="bi bi-layers"></i>
+                                            <span>Frappe</span>
                                         </div>
                                         <div class="skill-chip-item">
                                             <i class="bi bi-filetype-py"></i>
@@ -804,20 +824,36 @@
                                             <span>Laravel</span>
                                         </div>
                                         <div class="skill-chip-item">
+                                            <i class="bi bi-filetype-js"></i>
+                                            <span>JavaScript</span>
+                                        </div>
+                                        <div class="skill-chip-item">
+                                            <i class="bi bi-filetype-html"></i>
+                                            <span>HTML &amp; CSS</span>
+                                        </div>
+                                        <div class="skill-chip-item">
                                             <i class="bi bi-window-desktop"></i>
-                                            <span>.Net</span>
+                                            <span>VB.Net</span>
                                         </div>
                                         <div class="skill-chip-item">
                                             <i class="bi bi-server"></i>
                                             <span>MySQL</span>
                                         </div>
                                         <div class="skill-chip-item">
-                                            <i class="bi bi-git"></i>
-                                            <span>Git</span>
+                                            <i class="bi bi-diagram-3"></i>
+                                            <span>RestAPI</span>
+                                        </div>
+                                        <div class="skill-chip-item">
+                                            <i class="bi bi-filetype-ai"></i>
+                                            <span>Chatbot AI</span>
                                         </div>
                                         <div class="skill-chip-item">
                                             <i class="bi bi-cpu-fill"></i>
                                             <span>IoT</span>
+                                        </div>
+                                        <div class="skill-chip-item">
+                                            <i class="bi bi-git"></i>
+                                            <span>Git</span>
                                         </div>
                                     </div>
                                 </div>
